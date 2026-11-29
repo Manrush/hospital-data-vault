@@ -1,0 +1,6 @@
+# Игнорируемые файлы
+*.log
+*.tmp
+.idea/
+.vscode/
+pgdata/
